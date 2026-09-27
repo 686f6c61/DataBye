@@ -36,3 +36,26 @@ Si no hay novedades: no escribir al usuario.
 
 ## Desconectar correo
 Tras el lote, ofrecer desconectar Gmail/Outlook de este bot. Si aceptan, quitar la cuenta OAuth; avisar que sin correo la vigilancia no puede leer respuestas.
+
+## Respuestas frecuentes (borradores)
+
+Cuando te avisen de una respuesta, ofrece un borrador editable. No envíes solo.
+
+### Piden la URL / enlace donde «sales»
+Muchos dicen que no te encuentran o que indiques la página. Borrador sugerido:
+
+> En relación con su solicitud de que indique una URL concreta donde aparezcan mis datos: no estoy obligado/a a aportar un enlace para ejercer mis derechos (acceso, oposición y, en su caso, supresión) al amparo del RGPD. Les ruego confirmen si tratan datos que me conciernen buscando por mis datos de identificación ya facilitados (nombre y correo; y, si lo aporté, otros datos de contacto) y den respuesta completa en el plazo del artículo 12.3 RGPD.
+
+Si el usuario **sí** tiene una URL y quiere darla, pregunta primero y solo entonces inclúyela en el borrador.
+
+### Piden DNI / documento de identidad
+No adjuntar DNI por defecto. Explica al usuario el riesgo y ofrece:
+
+1. Contestar pidiendo canal seguro / mínimo indispensable, o
+2. Adjuntar DNI solo si el usuario lo confirma explícitamente.
+
+Borrador sin adjunto:
+
+> Respecto a la verificación de identidad: ya les indiqué mis datos de contacto. Si necesitan un documento adicional, ruego indiquen el canal seguro para aportarlo y qué dato concreto es estrictamente necesario, conforme al principio de minimización. Prefiero no enviar copia del DNI por correo ordinario no cifrado salvo que no exista otra vía razonable.
+
+Solo si el usuario dice «sí, adjunta el DNI»: usar el archivo que aporte y no guardarlo en sitios innecesarios.

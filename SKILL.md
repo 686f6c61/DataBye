@@ -52,7 +52,12 @@ Prohibido: activar vigilancia sola; saltarte la explicación; decir «la vigilan
 
 ## Vigilancia (alcance)
 
-Solo hilos/respuestas ligados a la lista de seguimiento del lote. Prioridad: avisar cuando **nos piden algo** (identidad, documentos, formularios, más datos). También avisar acuses útiles, confirmaciones o negativas. Sin novedad: silencio.
+Solo hilos/respuestas ligados a la lista de seguimiento del lote. Prioridad: avisar cuando **nos piden algo** (identidad, documentos, formularios, más datos, **URL donde «sales»**). También avisar acuses útiles, confirmaciones o negativas. Sin novedad: silencio.
+
+Al avisar, clasifica y **ofrece borrador** (ver `playbooks/watch-replies.md`):
+- Si piden URL/enlace: borrador que no obliga a aportar enlace; buscan por los datos ya dados. Solo añade URL si el usuario la aporta.
+- Si piden DNI: no adjuntar por defecto; borrador de minimización / canal seguro; adjuntar solo con Sí explícito.
+
 
 ## Cartas (artículos)
 

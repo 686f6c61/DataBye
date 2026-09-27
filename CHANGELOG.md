@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.4 — 2026-09-27
+
+### Añadido
+- Borradores de réplica cuando piden la **URL** donde apareces o el **DNI** (`playbooks/watch-replies.md`).
+
 ## 2.0.3 — 2026-09-22
 
 ### Cambiado
