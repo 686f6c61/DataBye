@@ -1,6 +1,6 @@
 # DataBye landing: static site + wizard demo (nginx unprivileged alpine)
 # Coolify: build_pack=dockerfile, git_branch=landing, base_directory=/
-FROM nginxinc/nginx-unprivileged:alpine
+FROM nginx/nginx-unprivileged:alpine
 COPY --chown=nginx:nginx index.html styles.css favicon.svg favicon.png wizard.html llms.txt /usr/share/nginx/html/
 COPY --chown=nginx:nginx nginx.conf /etc/nginx/conf.d/default.conf
 EXPOSE 8080
